@@ -12,7 +12,6 @@ if (!$id) {
     die("Invalid transaction ID.");
 }
 
-// Fetch existing record
 $stmt = $pdo->prepare("SELECT * FROM transactions WHERE id = ? AND user_id = ?");
 $stmt->execute([$id, $_SESSION["user_id"]]);
 $transaction = $stmt->fetch();
@@ -21,7 +20,6 @@ if (!$transaction) {
     die("Transaction not found.");
 }
 
-// Handle update
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $food_name = trim($_POST["food_name"]);
     $quantity = $_POST["quantity"];
@@ -46,7 +44,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <meta charset="UTF-8">
     <title>Update Transaction</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css"> <!-- ✅ link to your custom palette -->
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body class="bg-light">
 

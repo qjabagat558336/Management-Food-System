@@ -12,7 +12,6 @@ if (!$id) {
     die("Invalid transaction ID.");
 }
 
-// Handle delete confirmation
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (isset($_POST["confirm"])) {
         $stmt = $pdo->prepare("DELETE FROM transactions WHERE id = ? AND user_id = ?");
@@ -28,7 +27,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <meta charset="UTF-8">
     <title>Delete Transaction</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css"> <!-- ✅ link to your custom palette -->
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body class="bg-light">
 

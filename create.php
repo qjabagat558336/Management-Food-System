@@ -58,7 +58,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <button type="submit" class="btn btn-success w-100 mb-3">Add Transaction</button>
         </form>
 
-        <!-- Navigation buttons -->
         <div class="d-flex justify-content-between">
             <a href="dashboard.php" class="btn btn-secondary">← Back to Dashboard</a>
             <a href="read.php" class="btn btn-primary">View Transactions →</a>
